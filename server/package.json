@@ -1,0 +1,36 @@
+{
+  "name": "@tardis/server",
+  "version": "1.0.0",
+  "description": "Tardis server application",
+  "type": "module",
+  "author": "Vincent Wang <wang.yuanqiu007@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "BUN_WATCH=true bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "drizzle:push": "drizzle-kit push --config ./drizzle.config.ts",
+    "drizzle:studio": "drizzle-kit studio --config ./drizzle.config.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11",
+    "@fastify/jwt": "^10.0.0",
+    "@libsql/client": "^0.15",
+    "chalk": "4",
+    "dotenv": "^16.6.1",
+    "drizzle-orm": "^0.43",
+    "drizzle-zod": "^0.7",
+    "exifr": "^7",
+    "fastify": "^5",
+    "fastify-plugin": "^5.0.1",
+    "fastify-type-provider-zod": "^4",
+    "nanoid": "^5.1.5",
+    "sharp": "^0.34",
+    "shelljs": "^0.10.0",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/shelljs": "^0.8.17",
+    "drizzle-kit": "^0.31"
+  }
+}

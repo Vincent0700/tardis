@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: '0xProto';
+  src: url(../assets/fonts/0xProto-Regular.woff2);
+}
+
+.font-mono {
+  font-family: '0xProto', monospace, system-ui, -apple-system, sans-serif;
+}
+
+pre {
+  @apply font-mono text-xs;
+}
